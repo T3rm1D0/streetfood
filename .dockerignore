@@ -1,0 +1,9 @@
+.venv
+__pycache__
+.github
+.git
+docs
+tools
+*.pyc
+notebooks
+figures

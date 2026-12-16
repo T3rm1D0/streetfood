@@ -1,0 +1,18 @@
+# docker compose up --build
+#   Gradio demo:      http://localhost:7860
+#   Custom web app:   http://localhost:8000
+services:
+  gradio:
+    build: .
+    image: streetfood
+    ports:
+      - "${GRADIO_PORT:-7860}:7860"
+
+  web:
+    image: streetfood  # same image, built by the gradio service
+    pull_policy: never
+    depends_on:
+      - gradio
+    command: ["uvicorn", "server:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "${WEB_PORT:-8000}:8000"

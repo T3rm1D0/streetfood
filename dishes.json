@@ -1,6 +1,5 @@
-[
- {
-  "key": "Banh beo",
+{
+ "Banh beo": {
   "name": "Bánh bèo",
   "desc": "Small steamed rice cakes served in little dishes.",
   "ingredients": "rice flour, dried shrimp, scallion oil, crispy pork skin, fish sauce",
@@ -8,8 +7,7 @@
   "vegetarian": "no",
   "allergens": "shellfish, fish"
  },
- {
-  "key": "Banh bot loc",
+ "Banh bot loc": {
   "name": "Bánh bột lọc",
   "desc": "Chewy, see-through tapioca dumplings, often wrapped in banana leaf.",
   "ingredients": "tapioca starch, shrimp, pork belly, fish sauce dip",
@@ -17,8 +15,7 @@
   "vegetarian": "no",
   "allergens": "shellfish, fish"
  },
- {
-  "key": "Banh can",
+ "Banh can": {
   "name": "Bánh căn",
   "desc": "Small rice cakes cooked in clay molds, dipped in fish sauce.",
   "ingredients": "rice flour, quail egg or shrimp, scallions, fish sauce",
@@ -26,8 +23,7 @@
   "vegetarian": "no",
   "allergens": "egg, shellfish, fish"
  },
- {
-  "key": "Banh canh",
+ "Banh canh": {
   "name": "Bánh canh",
   "desc": "Soup with thick, chewy tapioca-rice noodles.",
   "ingredients": "thick noodles, pork or crab, fish cake, broth",
@@ -35,8 +31,7 @@
   "vegetarian": "no",
   "allergens": "shellfish, fish"
  },
- {
-  "key": "Banh chung",
+ "Banh chung": {
   "name": "Bánh chưng",
   "desc": "Square sticky rice cake wrapped in leaves, a Tết (New Year) dish.",
   "ingredients": "sticky rice, mung beans, pork belly, dong leaves",
@@ -44,8 +39,7 @@
   "vegetarian": "no",
   "allergens": "none common"
  },
- {
-  "key": "Banh cuon",
+ "Banh cuon": {
   "name": "Bánh cuốn",
   "desc": "Thin steamed rice rolls, a classic Hà Nội breakfast.",
   "ingredients": "rice sheets, minced pork, wood ear mushroom, fried shallots, pork sausage, fish sauce dip",
@@ -53,8 +47,7 @@
   "vegetarian": "no",
   "allergens": "fish"
  },
- {
-  "key": "Banh duc",
+ "Banh duc": {
   "name": "Bánh đúc",
   "desc": "Soft rice-flour cake, served hot with toppings or cold with sauce.",
   "ingredients": "rice flour, minced pork, wood ear mushroom, fish sauce",
@@ -62,8 +55,7 @@
   "vegetarian": "sometimes",
   "allergens": "fish"
  },
- {
-  "key": "Banh gio",
+ "Banh gio": {
   "name": "Bánh giò",
   "desc": "Pyramid-shaped rice dumpling in banana leaf.",
   "ingredients": "rice flour, minced pork, wood ear mushroom, quail egg",
@@ -71,8 +63,7 @@
   "vegetarian": "no",
   "allergens": "egg"
  },
- {
-  "key": "Banh khot",
+ "Banh khot": {
   "name": "Bánh khọt",
   "desc": "Mini crispy turmeric pancakes, wrapped in greens to eat.",
   "ingredients": "rice flour, turmeric, coconut milk, shrimp, herbs, fish sauce",
@@ -80,8 +71,7 @@
   "vegetarian": "no",
   "allergens": "shellfish, fish"
  },
- {
-  "key": "Banh mi",
+ "Banh mi": {
   "name": "Bánh mì",
   "desc": "Vietnamese baguette sandwich.",
   "ingredients": "baguette, pâté, cold cuts, pickled carrot and daikon, cilantro, chili, mayonnaise",
@@ -89,8 +79,7 @@
   "vegetarian": "vegetarian versions exist",
   "allergens": "gluten, egg, soy"
  },
- {
-  "key": "Banh pia",
+ "Banh pia": {
   "name": "Bánh pía",
   "desc": "Flaky pastry from Sóc Trăng with a sweet filling.",
   "ingredients": "wheat pastry, mung bean, durian, salted egg yolk",
@@ -98,8 +87,7 @@
   "vegetarian": "sometimes",
   "allergens": "gluten, egg"
  },
- {
-  "key": "Banh tet",
+ "Banh tet": {
   "name": "Bánh tét",
   "desc": "Cylinder-shaped sticky rice cake in banana leaves, a Tết dish.",
   "ingredients": "sticky rice, mung beans, pork belly, banana leaves",
@@ -107,8 +95,7 @@
   "vegetarian": "vegetarian versions exist",
   "allergens": "none common"
  },
- {
-  "key": "Banh trang nuong",
+ "Banh trang nuong": {
   "name": "Bánh tráng nướng",
   "desc": "Grilled rice paper, often called 'Vietnamese pizza'.",
   "ingredients": "rice paper, quail egg, scallions, dried shrimp, sausage, chili sauce",
@@ -116,8 +103,7 @@
   "vegetarian": "no",
   "allergens": "egg, shellfish"
  },
- {
-  "key": "Banh xeo",
+ "Banh xeo": {
   "name": "Bánh xèo",
   "desc": "Crispy turmeric pancake, wrapped in greens and dipped in fish sauce.",
   "ingredients": "rice flour, turmeric, shrimp, pork, bean sprouts, herbs, fish sauce",
@@ -125,8 +111,7 @@
   "vegetarian": "no",
   "allergens": "shellfish, fish"
  },
- {
-  "key": "Bun bo Hue",
+ "Bun bo Hue": {
   "name": "Bún bò Huế",
   "desc": "Spicy lemongrass beef noodle soup from Huế.",
   "ingredients": "round rice noodles, beef shank, pork knuckle, congealed blood, lemongrass, shrimp paste",
@@ -134,8 +119,7 @@
   "vegetarian": "no",
   "allergens": "shellfish, fish"
  },
- {
-  "key": "Bun dau mam tom",
+ "Bun dau mam tom": {
   "name": "Bún đậu mắm tôm",
   "desc": "Hà Nội platter of noodles and fried tofu with strong shrimp paste.",
   "ingredients": "rice vermicelli, fried tofu, boiled pork, green rice sausage, herbs, fermented shrimp paste",
@@ -143,8 +127,7 @@
   "vegetarian": "no",
   "allergens": "shellfish, soy"
  },
- {
-  "key": "Bun mam",
+ "Bun mam": {
   "name": "Bún mắm",
   "desc": "Noodle soup with a strong fermented-fish broth.",
   "ingredients": "rice noodles, fermented fish broth, seafood, roast pork, eggplant",
@@ -152,8 +135,7 @@
   "vegetarian": "no",
   "allergens": "fish, shellfish"
  },
- {
-  "key": "Bun rieu",
+ "Bun rieu": {
   "name": "Bún riêu",
   "desc": "Crab and tomato noodle soup.",
   "ingredients": "rice noodles, crab paste, tomato, fried tofu, blood cake, herbs",
@@ -161,8 +143,7 @@
   "vegetarian": "no",
   "allergens": "shellfish, soy"
  },
- {
-  "key": "Bun thit nuong",
+ "Bun thit nuong": {
   "name": "Bún thịt nướng",
   "desc": "Cold rice noodles with grilled pork and herbs.",
   "ingredients": "rice vermicelli, grilled pork, herbs, pickles, peanuts, fish sauce",
@@ -170,8 +151,7 @@
   "vegetarian": "no",
   "allergens": "peanuts, fish"
  },
- {
-  "key": "Ca kho to",
+ "Ca kho to": {
   "name": "Cá kho tộ",
   "desc": "Fish caramelized and braised in a clay pot, eaten with rice.",
   "ingredients": "catfish, caramel, fish sauce, pepper, chili",
@@ -179,8 +159,7 @@
   "vegetarian": "no",
   "allergens": "fish"
  },
- {
-  "key": "Canh chua",
+ "Canh chua": {
   "name": "Canh chua",
   "desc": "Sweet-and-sour southern soup.",
   "ingredients": "tamarind, pineapple, tomato, okra, bean sprouts, herbs, fish",
@@ -188,8 +167,7 @@
   "vegetarian": "vegetarian versions exist",
   "allergens": "fish"
  },
- {
-  "key": "Cao lau",
+ "Cao lau": {
   "name": "Cao lầu",
   "desc": "Hội An noodles with pork, served with little broth.",
   "ingredients": "thick chewy noodles, char siu pork, crispy noodle croutons, herbs",
@@ -197,8 +175,7 @@
   "vegetarian": "no",
   "allergens": "soy, gluten (soy sauce)"
  },
- {
-  "key": "Chao long",
+ "Chao long": {
   "name": "Cháo lòng",
   "desc": "Rice porridge with pork offal.",
   "ingredients": "rice porridge, pork intestines, liver, heart, blood cake, herbs",
@@ -206,8 +183,7 @@
   "vegetarian": "no",
   "allergens": "fish"
  },
- {
-  "key": "Com tam",
+ "Com tam": {
   "name": "Cơm tấm",
   "desc": "Broken rice plate, a Saigon classic.",
   "ingredients": "broken rice, grilled pork chop, shredded pork skin, egg meatloaf, fried egg, fish sauce",
@@ -215,8 +191,7 @@
   "vegetarian": "no",
   "allergens": "egg, fish"
  },
- {
-  "key": "Goi cuon",
+ "Goi cuon": {
   "name": "Gỏi cuốn",
   "desc": "Fresh (not fried) spring rolls in rice paper.",
   "ingredients": "rice paper, shrimp, pork, vermicelli, lettuce, herbs, hoisin-peanut dip",
@@ -224,8 +199,7 @@
   "vegetarian": "vegetarian versions exist",
   "allergens": "shellfish, peanuts, soy"
  },
- {
-  "key": "Hu tieu",
+ "Hu tieu": {
   "name": "Hủ tiếu",
   "desc": "Clear pork-broth noodle soup from the south.",
   "ingredients": "rice noodles, pork broth, sliced pork, shrimp, quail eggs, herbs",
@@ -233,8 +207,7 @@
   "vegetarian": "no",
   "allergens": "shellfish, egg"
  },
- {
-  "key": "Mi quang",
+ "Mi quang": {
   "name": "Mì Quảng",
   "desc": "Turmeric noodles with a little rich broth, from Quảng Nam.",
   "ingredients": "turmeric rice noodles, shrimp, pork, quail egg, peanuts, sesame rice cracker",
@@ -242,8 +215,7 @@
   "vegetarian": "no",
   "allergens": "peanuts, sesame, shellfish, egg"
  },
- {
-  "key": "Nem chua",
+ "Nem chua": {
   "name": "Nem chua",
   "desc": "Fermented pork rolls wrapped in leaves; eaten without cooking.",
   "ingredients": "fermented raw pork, pork skin, garlic, chili",
@@ -251,8 +223,7 @@
   "vegetarian": "no",
   "allergens": "none common"
  },
- {
-  "key": "Pho",
+ "Pho": {
   "name": "Phở",
   "desc": "Rice noodle soup with aromatic broth, Vietnam's most famous dish.",
   "ingredients": "flat rice noodles, beef (or chicken) broth with star anise, herbs",
@@ -260,8 +231,7 @@
   "vegetarian": "no",
   "allergens": "fish (fish sauce)"
  },
- {
-  "key": "Xoi xeo",
+ "Xoi xeo": {
   "name": "Xôi xéo",
   "desc": "Sticky rice with mung bean paste and fried shallots.",
   "ingredients": "sticky rice, turmeric, mung bean paste, fried shallots",
@@ -269,4 +239,4 @@
   "vegetarian": "often",
   "allergens": "none common"
  }
-]
+}

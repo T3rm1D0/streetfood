@@ -1,0 +1,12 @@
+{
+  "name": "Vietnamese Street-Food Recognizer",
+  "short_name": "Street Food",
+  "description": "Photograph a Vietnamese dish to learn what it is and what's in it.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf6ef",
+  "theme_color": "#b8322a",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

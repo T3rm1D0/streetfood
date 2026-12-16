@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vietnamese Street-Food Recognizer</title>
+<meta name="description" content="Snap a photo of a Vietnamese dish to learn what it is and what's usually in it.">
+<meta name="theme-color" content="#b8322a">
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <img src="/icon.svg" alt="" class="logo" width="40" height="40">
+    <div>
+      <h1>Street-Food Recognizer</h1>
+      <p class="sub">Photograph a Vietnamese dish. Find out what it is and what's in it.</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- input -->
+  <section id="input-panel" class="card">
+    <div id="drop" class="drop" tabindex="0" role="button" aria-label="Choose a photo of a dish, or drop one here">
+      <svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true"><path fill="currentColor" d="M9 3 7.2 5H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9Zm3 5a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>
+      <strong>Drop a photo here</strong>
+      <span>or paste one from the clipboard</span>
+    </div>
+    <div class="actions">
+      <button id="btn-upload" class="btn primary" type="button">Choose photo</button>
+      <button id="btn-camera" class="btn" type="button">Use camera</button>
+    </div>
+    <input id="file" type="file" accept="image/*" hidden>
+    <input id="file-capture" type="file" accept="image/*" capture="environment" hidden>
+
+    <div id="camera" class="camera" hidden>
+      <video id="video" playsinline autoplay muted></video>
+      <div class="actions">
+        <button id="btn-snap" class="btn primary" type="button">Take photo</button>
+        <button id="btn-cam-close" class="btn" type="button">Cancel</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- status -->
+  <p id="error" class="error" role="alert" hidden></p>
+  <div id="loading" class="loading" hidden aria-live="polite">
+    <span class="spinner" aria-hidden="true"></span> Looking at your dish…
+  </div>
+
+  <!-- results -->
+  <section id="results" class="results" hidden aria-live="polite">
+    <div class="card viewer">
+      <div class="img-box">
+        <img id="img-crop" alt="Your photo, cropped to what the model saw">
+        <img id="img-heat" alt="Heatmap of the areas the model focused on" hidden>
+      </div>
+      <div class="seg" role="group" aria-label="Image view">
+        <button type="button" class="on" data-view="crop" aria-pressed="true">Photo</button>
+        <button type="button" data-view="heat" aria-pressed="false">What the model looked at</button>
+      </div>
+      <p class="hint">The heatmap (Grad-CAM) shows the parts of the photo that drove the prediction. Red means more influence.</p>
+    </div>
+
+    <div class="card info">
+      <div id="unsure" class="unsure" hidden>
+        <strong>Not sure.</strong> The model's top guess is under 50%. It could be any of the three below.
+      </div>
+      <h2 id="dish-name"></h2>
+      <p id="dish-desc" class="desc"></p>
+
+      <dl class="facts">
+        <dt>Main ingredients</dt><dd id="dish-ingredients"></dd>
+        <dt>Meat / seafood</dt><dd id="dish-meat"></dd>
+        <dt>Vegetarian</dt><dd id="dish-veg"></dd>
+        <dt>Common allergens</dt><dd id="dish-allergens" class="chips"></dd>
+      </dl>
+      <p class="disclaimer">This is a typical recipe. Recipes vary, so always ask the vendor, especially about allergies.</p>
+
+      <h3>Top 3 guesses</h3>
+      <ol id="preds" class="preds"></ol>
+
+      <button id="btn-again" class="btn primary block" type="button">Try another dish</button>
+    </div>
+  </section>
+
+  <!-- catalog -->
+  <details class="card catalog">
+    <summary>The 30 dishes it knows</summary>
+    <ul id="catalog-list"></ul>
+  </details>
+</main>
+
+<footer class="wrap foot">
+  ResNet-50 fine-tuned on 30 Vietnamese dishes · 84.5% test accuracy
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
